@@ -119,6 +119,8 @@ Todas as páginas devem ser nomeadas com inicial minúscula.
 │   │   ├── cadastrar.php
 │   │   ├── editar.php
 
+```
+
 ## 4 Geral 
 ### Nome de variáveis
 As variáveis precisam ser explicativas. Não usar, de forma alguma, variáveis que não fazem sentido, exemplo:
@@ -171,3 +173,4 @@ class Usuarios extends CI_Controller
          // Corpo do método
       }
 }
+````
