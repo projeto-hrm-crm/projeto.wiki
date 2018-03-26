@@ -49,7 +49,7 @@ class Fornecedor extends CI_Controller {
 
 ## 2. Modelos e Banco de Dados
 ### 2.1 Tabelas e nome de modelos
-O nome dos modelos devem seguir o padrão **Tabela_Model**, isso garante que nenhuma
+O nome dos modelos devem seguir o padrão **Tabela_model**, isso garante que nenhuma
 outra classe sobrescreva ou seja sobrescrita pelo modelo.
 ````php
 <?php
@@ -93,7 +93,7 @@ class Blog_model extends CI_Model {
 
 Algumas regras utilizadas:
  - Nomes de tabelas sempre no **SINGULAR**;
- - Atributos chaves primárias devem se apenas 'id';
+ - Atributos chaves primárias devem ser nomeadas com o nome da tabela seguido por 'id';
  - Id's de chaves estrangeiras sempre no **SINGULAR**;
  - Nome de campos e tabelas em **MINÚSCULO** e utilizando **snake_case**:  
  **Ex:** `cursos_semestres` e `curso_id`;
