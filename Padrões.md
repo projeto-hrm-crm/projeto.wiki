@@ -8,7 +8,8 @@ Por convenção, todos os nomes de controllers devem estar no **SINGULAR**
 ````php
 <?php
 // Curso terá controle sobre as rotas em http://localhost/curso
-class Curso extends CI_Controller {
+class Curso extends CI_Controller 
+{
     // Rota: http://localhost/curso/index
     //       http://localhost/curso
     public function index() { echo 'página inicial'; }
@@ -34,12 +35,15 @@ em *index*, mas em uma função específica que será chamada.
 **Exemplo**: O Fornecedor não tem página inicial, ele vai direto para o cadastro:
 ````php
 <?php
-class Fornecedor extends CI_Controller {
-    public function index() {
+class Fornecedor extends CI_Controller 
+{
+    public function index() 
+    {
         $this->cadastrar();
     }
 
-    public function cadastrar() {
+    public function cadastrar() 
+    {
         // Lógica para o cadastro de Fornecedor
     }
 }
@@ -53,7 +57,8 @@ O nome dos modelos devem seguir o padrão **Tabela_model**, isso garante que nen
 outra classe sobrescreva ou seja sobrescrita pelo modelo.
 ````php
 <?php
-class Blog_model extends CI_Model {
+class Blog_model extends CI_Model 
+{
 
         public $title;
         public $content;
@@ -110,6 +115,6 @@ Todas as páginas devem ser nomeadas com inicial minúscula.
 ```
 ├── views/
 │   ├── fornecedor
-│   │   ├── index.html
-│   │   ├── cadastrar.html
-│   │   ├── editar.html
+│   │   ├── index.php
+│   │   ├── cadastrar.php
+│   │   ├── editar.php
