@@ -118,3 +118,56 @@ Todas as páginas devem ser nomeadas com inicial minúscula.
 │   │   ├── index.php
 │   │   ├── cadastrar.php
 │   │   ├── editar.php
+
+## 4 Geral 
+### Nome de variáveis
+As variáveis precisam ser explicativas. Não usar, de forma alguma, variáveis que não fazem sentido, exemplo:
+
+#### Não fazer
+$a = "Ta errado isso aqui"; 
+$varC = "Ainda está errado"; 
+
+#### Fazer
+$usuarios = "Correto"; 
+$total_linhas = "Correto";
+$nome_usuarios = "Correto"; 
+
+### Variáveis compostas
+As variáveis compostas seguiram o padrão snake case:
+
+#### Não fazer
+$minhaVariavelComposta = "ERRADO"; 
+
+#### Fazer
+$minha_variavel_composta = "CERTO"; 
+
+### Nome de métodos
+Os métodos seguirão o padrão camel case:
+
+#### Não fazer
+public function meu_metodo(){}
+
+#### Fazer
+public function meuMetodo(){}
+
+### Comentários
+A fim de não haver problemas ou duplicação de código desnecessário, haverá obrigatoriedade de comentários em cada método criado e os comentários seguirão o seguinte padrão:
+
+````php 
+<?php 
+class Usuarios extends CI_Controller
+{
+      /**
+      *@author: Fulano de tal
+      * Essa método tem a finalidade de filtrar usuários 
+      * por uma data especificada.
+      *
+      * @param $data_comeco String
+      * @param $data_fim    String
+      * @return mixed
+      */
+      public function buscarUsuariosPelaData($data_comeco, $data_fim)
+      {
+         // Corpo do método
+      }
+}
