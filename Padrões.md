@@ -126,31 +126,29 @@ Todas as páginas devem ser nomeadas com inicial minúscula.
 As variáveis precisam ser explicativas. Não usar, de forma alguma, variáveis que não fazem sentido, exemplo:
 
 #### Não fazer
-$a = "Ta errado isso aqui"; 
-$varC = "Ainda está errado"; 
+`$a = "Ta errado isso aqui"`; 
 
 #### Fazer
-$usuarios = "Correto"; 
-$total_linhas = "Correto";
-$nome_usuarios = "Correto"; 
+`$usuarios = "Correto"`; 
+`$total_linhas = "Correto"`; 
 
 ### Variáveis compostas
-As variáveis compostas seguiram o padrão snake case:
+As variáveis compostas seguirão o padrão snake case:
 
 #### Não fazer
-$minhaVariavelComposta = "ERRADO"; 
+`$minhaVariavelComposta = "ERRADO"`; 
 
 #### Fazer
-$minha_variavel_composta = "CERTO"; 
+`$minha_variavel_composta = "CERTO"`; 
 
 ### Nome de métodos
 Os métodos seguirão o padrão camel case:
 
 #### Não fazer
-public function meu_metodo(){}
+`public function meu_metodo(){}`
 
 #### Fazer
-public function meuMetodo(){}
+`public function meuMetodo(){}`
 
 ### Comentários
 A fim de não haver problemas ou duplicação de código desnecessário, haverá obrigatoriedade de comentários em cada método criado e os comentários seguirão o seguinte padrão:
