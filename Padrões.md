@@ -29,18 +29,18 @@ class Curso extends CI_Controller {
 **Obs:** As demais funções necessárias devem seguir este padrão, sendo sempre verbos;  
 **Obs²:** Para manter a utilização correta e fácil busca, qualquer função de ação
 que não seja lista ou página inicial utilizada no *index* não deve ser implementada
-em *index*, masem uma função específica que será chamada.
+em *index*, mas em uma função específica que será chamada.
 
-**Exemplo**: O FPA não tem página inicial, ele vai direto para o cadastro:
+**Exemplo**: O Fornecedor não tem página inicial, ele vai direto para o cadastro:
 ````php
 <?php
-class FPA extends CI_Controller {
+class Fornecedor extends CI_Controller {
     public function index() {
         $this->cadastrar();
     }
 
     public function cadastrar() {
-        // Lógica para o cadastro de FPA
+        // Lógica para o cadastro de Fornecedor
     }
 }
 ````
@@ -49,21 +49,67 @@ class FPA extends CI_Controller {
 
 ## 2. Modelos e Banco de Dados
 ### 2.1 Tabelas e nome de modelos
-O nome dos modelos devem seguir o padrão **Tabela_Model**, isso garante que alguma
+O nome dos modelos devem seguir o padrão **Tabela_Model**, isso garante que nenhuma
 outra classe sobrescreva ou seja sobrescrita pelo modelo.
-E para que o Eloquent (ORM) não gere o nome da tabela para busca, o padrão dele
-deve ser sobrescrito.
 ````php
 <?php
-class Usuario_Model extends Model {
-    // É necessário alterar o valor de $table para que o nome "Usuario_Models"
-    // não seja utilizado
-    protected $table = 'usuario';
+class Blog_model extends CI_Model {
+
+        public $title;
+        public $content;
+        public $date;
+
+        public function get()
+        {
+                $query = $this->db->get('entries', 10);
+                return $query->result();
+        }
+
+        public function insert()
+        {
+                $this->title    = $this->input->post('title');
+                $this->content  = $this->input->post('content');
+                $this->date     = time();
+
+                $this->db->insert('entries', $this);
+        }
+
+        public function update()
+        {
+                $this->title    = $this->input->post('title');
+                $this->content  = $this->input->post('content');
+                $this->date     = time();
+
+                $this->db->update('entries', $this, array('id' => $this->input->post('id')));
+        }
+
 }
 ````
+### 2.2 Nomes das funções no model
+- **insert**: Salva os dados no banco;
+- **get**: Recupera os registros da tabela;
+- **update**: Atualiza os dados no banco;
+- **remove**: Remove os dados do banco; 
+
 Algumas regras utilizadas:
  - Nomes de tabelas sempre no **SINGULAR**;
  - Atributos chaves primárias devem se apenas 'id';
  - Id's de chaves estrangeiras sempre no **SINGULAR**;
  - Nome de campos e tabelas em **MINÚSCULO** e utilizando **snake_case**:  
  **Ex:** `cursos_semestres` e `curso_id`;
+
+## 3 Views
+### 3.1 Nome das views
+As views devem conter pelo menos as páginas index, cadastrar e editar.
+
+Todas as páginas devem estar contidas em um diretório com o nome de sua respectiva funcionalidade,
+dentro do diretório views.
+
+Todas as páginas devem ser nomeadas com inicial minúscula.
+### 3.2 Estrutura do diretório views
+```
+├── views/
+│   ├── fornecedor
+│   │   ├── index.html
+│   │   ├── cadastrar.html
+│   │   ├── editar.html
