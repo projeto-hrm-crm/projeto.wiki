@@ -21,11 +21,11 @@ class Curso extends CI_Controller
 
 ### 1.2 Nomes das funções no controller
 - **index**: Lista de resultados, página inicial;
-- **cadastrar**: Formulário de cadastro;
-- **salvar**: Método que gera o modelo com base no formuário e salva no banco;
-- **editar**: Formulário de edição;
-- **atualizar**: Atualiza os dados no banco;
-- **deletar**: Remove do banco;  
+- **create**: Formulário de cadastro;
+- **save**: Método que gera o modelo com base no formuário e salva no banco;
+- **edit**: Formulário de edição;
+- **update**: Atualiza os dados no banco;
+- **delete**: Remove do banco;  
 
 **Obs:** As demais funções necessárias devem seguir este padrão, sendo sempre verbos;  
 **Obs²:** Para manter a utilização correta e fácil busca, qualquer função de ação
@@ -39,10 +39,10 @@ class Fornecedor extends CI_Controller
 {
     public function index() 
     {
-        $this->cadastrar();
+        $this->create();
     }
 
-    public function cadastrar() 
+    public function create() 
     {
         // Lógica para o cadastro de Fornecedor
     }
