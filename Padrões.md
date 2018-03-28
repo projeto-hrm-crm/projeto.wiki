@@ -15,7 +15,7 @@ class Curso extends CI_Controller
     public function index() { echo 'página inicial'; }
 
     // Rota: http://localhost/curso/cadastrar
-    public function cadastrar() { echo 'cadastro de curso'; }
+    public function create() { echo 'cadastro de curso'; }
 }
 ````
 
