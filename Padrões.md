@@ -21,10 +21,8 @@ class Curso extends CI_Controller
 
 ### 1.2 Nomes das funções no controller
 - **index**: Lista de resultados, página inicial;
-- **create**: Formulário de cadastro;
-- **save**: Método que gera o modelo com base no formuário e salva no banco;
-- **edit**: Formulário de edição;
-- **update**: Atualiza os dados no banco;
+- **create**: Formulário de cadastro, chama função insert do model;
+- **edit**: Formulário de edição, chama função update do model;
 - **delete**: Remove do banco;  
 
 **Obs:** As demais funções necessárias devem seguir este padrão, sendo sempre verbos;  
