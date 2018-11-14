@@ -3,11 +3,6 @@ As seeds foram criadas para popular o banco com valores pré estabelecidos, faci
 ## Criação das seeds
 Para acrescentar algum dado nos seeds deve-se preencher o arquivo **data** localizado em **projeto/application/libraries/seed**, para realizar a inserção deve-se observar os vetores contendo os valores que deveram ser inseridos.
 ## Arquivos utilizados
-* Data
-Arquivo que contém os dados à serem inseridos no banco.
-* Process
-
-Classe que contem as funções _truncate e _seed, responsáveis por limpar e preencher a tabela respectivamente.
-* Seeds
-
-Classe onde onde é realizado o truncate do banco, e após isso as inserções.
+* Data -> Arquivo que contém os dados à serem inseridos no banco.
+* Process -> Classe que contem as funções _truncate e _seed, responsáveis por limpar e preencher a tabela respectivamente.
+* Seeds -> Classe onde onde é realizado o truncate do banco, e após isso as inserções.
