@@ -6,6 +6,8 @@ Para acrescentar algum dado nos seeds deve-se preencher o arquivo **data** local
 * Data
 Arquivo que contém os dados à serem inseridos no banco.
 * Process
+
 Classe que contem as funções _truncate e _seed, responsáveis por limpar e preencher a tabela respectivamente.
 * Seeds
+
 Classe onde onde é realizado o truncate do banco, e após isso as inserções.
