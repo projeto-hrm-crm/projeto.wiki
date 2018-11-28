@@ -1,13 +1,10 @@
-# Introdução
-O sistema de módulo é responsável pelo gerenciamento de ações e funcionalidades que um usuário irá realizar no sistema. 
-
 # Gerenciamento de Módulos e Submódulos
-Os módulos já são pre-definidos sendo o HRM (Gestão de Recursos Humanos) e o CRM (Gerenciamento do Relacionamento com o Cliente). A partir das funcionalidades desenvolvidas criado submódulos e atribuídos a seus respectivos módulos em relacionamento de 1:N.
+Os módulos já estão pre-definidos sendo o HRM (Gestão de Recursos Humanos) e o CRM (Gerenciamento do Relacionamento com o Cliente). A partir das funcionalidades desenvolvidas criado submódulos e atribuídos a seus respectivos módulos em relacionamento de 1:N.
 
 ![](https://github.com/projeto-hrm-crm/projeto/blob/master/documentacao/images/modulo_submodulo.jpg)
 
 # Gerenciamento de Menus e Permissões
-O sistema de gerenciamento de menu funciona de maneira similar aos módulos em um relacionamento 1:N com submenu, onde é cadastrado os menus do sistema e seus submenus correspondentes. A tabela permissão é responsável por determina o que cada tipo de usuário terá acesso e poderá realizar dentro do sistema.
+O sistema de gerenciamento de menu funciona de maneira similar aos módulos em um relacionamento 1:N com submenu, onde é cadastrado os menus do sistema e seus submenus correspondentes. A tabela permissão é responsável por determina o que cada tipo de usuário terá acesso e poderá realizar dentro do sistema, em questão de ação como cadastrar, visualizar, editar e excluir.
 
 ![](https://github.com/projeto-hrm-crm/projeto/blob/master/documentacao/images/gerencimento_de_permissoes.jpg)
 
