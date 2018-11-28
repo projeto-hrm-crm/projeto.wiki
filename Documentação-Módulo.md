@@ -11,4 +11,4 @@ O sistema de gerenciamento de menu funciona de maneira similar aos módulos em u
 
 ![](https://github.com/projeto-hrm-crm/projeto/blob/master/documentacao/images/gerencimento_de_permissoes.jpg)
 
-No caso de criação de novas funcionalidades e módulos, é necessário que as novas rotas criadas sejam adicionadas ao banco de dado e as devidas permissões desses caminhos atribuídas aos respectivos tipo usuário.
+No caso de criação de novas funcionalidades e módulos, é necessário que as novas rotas criadas sejam adicionadas ao banco de dado e as devidas permissões desses caminhos atribuídas aos respectivos tipo usuário. Além disto na sessão de cadastro de novas empresas ao sistema é necessário verificar as dependências de submódulos.
