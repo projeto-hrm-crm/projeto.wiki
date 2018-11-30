@@ -23,7 +23,7 @@ Widget Roles: definem widgets para a navegação do usuário;
 
 Document Structure Roles: definem estruturas da página.
 
-### Exemplo de aplicação no Lambda
+### Exemplo de aplicação no Lambda ( home do admin )
 
 
 `<div class="col-md-4" role="presentation">` 
